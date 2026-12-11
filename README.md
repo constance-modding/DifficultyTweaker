@@ -1,4 +1,4 @@
-# Constance Difficulty Tweaker
+# Difficulty Tweaker
 
 Difficulty tweaks for Constance, ported on top of [ConstanceKit](https://github.com/constance-modding/ConstanceKit).
 All options live on the journal **Mods** page, with French and English labels.

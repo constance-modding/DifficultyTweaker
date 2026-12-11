@@ -1,8 +1,8 @@
 {
   "id": "net.itsthesky.ConstanceDifficultyTweaker",
-  "name": "Constance Difficulty Tweaker",
+  "name": "Difficulty Tweaker",
   "author": "Sky",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Tweak damage multipliers, health potion vials, dash projectiles and more from the journal Mods page.",
   "gameVersion": ">=1.1.0",
   "dependencies": {
