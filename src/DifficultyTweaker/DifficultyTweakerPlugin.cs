@@ -16,7 +16,7 @@ public sealed class DifficultyTweakerPlugin : BaseUnityPlugin
     {
         public const string Guid = "net.itsthesky.ConstanceDifficultyTweaker";
         public const string Name = "Constance Difficulty Tweaker";
-        public const string Version = "2.0.1";
+        public const string Version = "2.0.2";
     }
 
     internal static ModLog Log { get; } = ModLog.For(Plugin.Guid);
