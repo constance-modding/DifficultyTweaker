@@ -3,7 +3,7 @@ using HarmonyLib;
 using Leo;
 using UnityEngine;
 
-namespace ConstanceDifficultyTweaker.Patches;
+namespace DifficultyTweaker.Patches;
 
 [HarmonyPatch]
 public static class BossBalloonPatches

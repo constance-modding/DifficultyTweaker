@@ -72,17 +72,17 @@ net.itsthesky.ConstanceDifficultyTweaker/
   manifest.json
   icon.png
   assets/icons/difficulty.png
-  plugins/ConstanceDifficultyTweaker.dll
+  plugins/DifficultyTweaker.dll
 ```
 
-**Remove the legacy mod first:** delete `<game>/BepInEx/plugins/ConstanceDifficultyTweaker`
+**Remove the legacy mod first:** delete `<game>/BepInEx/plugins/DifficultyTweaker`
 (the old v1 install) before installing this version. BepInEx skips v1 because of the shared
 plugin id, but the stale folder stays on disk and is listed as an unindexed mod.
 
 ## Build
 
 ```powershell
-dotnet build src/ConstanceDifficultyTweaker/ConstanceDifficultyTweaker.csproj
+dotnet build src/DifficultyTweaker/DifficultyTweaker.csproj
 ```
 
 The build looks for the game at the standard Steam path; set the `ConstancePath` environment

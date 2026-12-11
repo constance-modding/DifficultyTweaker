@@ -6,8 +6,8 @@
   "description": "Tweak damage multipliers, health potion vials, dash projectiles and more from the journal Mods page.",
   "gameVersion": ">=1.1.0",
   "dependencies": {
-    "constance-modding.constancekit": "^0.1.0"
+    "constance-modding.constancekit": "^0.2.0"
   },
   "conflicts": [],
-  "repo": "https://github.com/constance-modding/ConstanceDifficultyTweaker"
+  "repo": "https://github.com/constance-modding/DifficultyTweaker"
 }

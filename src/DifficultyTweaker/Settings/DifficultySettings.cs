@@ -1,9 +1,9 @@
-using ConstanceDifficultyTweaker.Patches;
+using DifficultyTweaker.Patches;
 using ConstanceKit;
 
-namespace ConstanceDifficultyTweaker;
+namespace DifficultyTweaker;
 
-[ModSettings(ConstanceDifficultyTweakerPlugin.Plugin.Guid)]
+[ModSettings(DifficultyTweakerPlugin.Plugin.Guid)]
 public static class DifficultySettings
 {
     [Setting(ModStrings.CategoryMain, ModStrings.TakenDamageMultiplier)]

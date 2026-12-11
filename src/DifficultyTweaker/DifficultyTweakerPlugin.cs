@@ -1,16 +1,16 @@
 using System;
 using BepInEx;
 using Constance;
-using ConstanceDifficultyTweaker.Patches;
+using DifficultyTweaker.Patches;
 using ConstanceKit;
 using ConstanceKit.Core;
 using HarmonyLib;
 
-namespace ConstanceDifficultyTweaker;
+namespace DifficultyTweaker;
 
 [BepInPlugin(Plugin.Guid, Plugin.Name, Plugin.Version)]
 [BepInDependency(ConstanceKitPlugin.Guid)]
-public sealed class ConstanceDifficultyTweakerPlugin : BaseUnityPlugin
+public sealed class DifficultyTweakerPlugin : BaseUnityPlugin
 {
     public static class Plugin
     {

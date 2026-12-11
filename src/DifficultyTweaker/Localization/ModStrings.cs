@@ -1,6 +1,6 @@
 using ConstanceKit;
 
-namespace ConstanceDifficultyTweaker;
+namespace DifficultyTweaker;
 
 public static class ModStrings
 {

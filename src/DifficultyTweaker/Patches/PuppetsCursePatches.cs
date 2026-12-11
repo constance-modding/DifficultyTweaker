@@ -1,7 +1,7 @@
 using Constance;
 using HarmonyLib;
 
-namespace ConstanceDifficultyTweaker.Patches;
+namespace DifficultyTweaker.Patches;
 
 [HarmonyPatch]
 public static class PuppetsCursePatches

@@ -4,7 +4,7 @@ using ConstanceKit.Core;
 using HarmonyLib;
 using UnityEngine;
 
-namespace ConstanceDifficultyTweaker.Patches;
+namespace DifficultyTweaker.Patches;
 
 [HarmonyPatch(typeof(CConPlayerPotion))]
 public static class PotionPatches
@@ -58,7 +58,7 @@ public static class PotionPatches
             return true;
         }
 
-        ConstanceDifficultyTweakerPlugin.Log.Debug($"HealthPotionCount override: vials = {count.Value}");
+        DifficultyTweakerPlugin.Log.Debug($"HealthPotionCount override: vials = {count.Value}");
         __instance.UpdatePotionCount(__instance.Current, (int)count.Value);
         return false;
     }

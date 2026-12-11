@@ -2,15 +2,15 @@
 
   <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework>
-    <AssemblyName>ConstanceDifficultyTweaker</AssemblyName>
-    <RootNamespace>ConstanceDifficultyTweaker</RootNamespace>
+    <AssemblyName>DifficultyTweaker</AssemblyName>
+    <RootNamespace>DifficultyTweaker</RootNamespace>
     <ConstanceModId>net.itsthesky.ConstanceDifficultyTweaker</ConstanceModId>
     <ConstanceManifestPath>$(MSBuildThisFileDirectory)..\..\manifest.json</ConstanceManifestPath>
     <IsPackable>false</IsPackable>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="ConstanceKit" Version="0.1.*" ExcludeAssets="runtime" />
+    <PackageReference Include="ConstanceKit" Version="0.2.*" ExcludeAssets="runtime" />
     <PackageReference Include="BepInEx.Core" Version="5.4.21" ExcludeAssets="runtime" PrivateAssets="all" />
     <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.*" PrivateAssets="all" />
     <PackageReference Include="Constance.GameLibs" Version="1.1.3" ExcludeAssets="runtime" PrivateAssets="all" Condition="'$(_ConstanceHasLocalGame)' != 'true'" />
@@ -48,7 +48,7 @@
     <Copy SourceFiles="$(ConstanceRepoRoot)\icon.png" DestinationFolder="$(ConstancePluginDir)" SkipUnchangedFiles="true" Condition="Exists('$(ConstanceRepoRoot)\icon.png')" />
     <Copy SourceFiles="@(ConstanceAssetFile)" DestinationFolder="$(ConstancePluginDir)\assets\%(RecursiveDir)" SkipUnchangedFiles="true" />
     <Copy SourceFiles="@(ConstanceLangFile)" DestinationFolder="$(ConstancePluginDir)\lang" SkipUnchangedFiles="true" Condition="Exists('$(ConstanceRepoRoot)\lang')" />
-    <Message Importance="high" Text="ConstanceDifficultyTweaker deploy: $(TargetFileName) -> $(ConstancePluginDir)" />
+    <Message Importance="high" Text="DifficultyTweaker deploy: $(TargetFileName) -> $(ConstancePluginDir)" />
   </Target>
 
 </Project>

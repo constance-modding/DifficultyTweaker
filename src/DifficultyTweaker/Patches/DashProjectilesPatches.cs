@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using Constance;
 using HarmonyLib;
 
-namespace ConstanceDifficultyTweaker.Patches;
+namespace DifficultyTweaker.Patches;
 
 [HarmonyPatch(typeof(SConInspiration_DashProjectiles))]
 public static class DashProjectilesPatches
